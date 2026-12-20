@@ -10,7 +10,7 @@ Antenna,1,4.56,4.56,https://www.digikey.com/en/products/detail/olimex-ltd/ANTENN
 47nF Capacitor,2,0.09,0.18,https://www.digikey.com/en/products/detail/kemet/C0402C473K3RECTU/8643594
 15pF,4,0.03,0.12,https://www.digikey.com/en/products/detail/murata-electronics/GRM1555C1H150JA01D/2791374
 1uF,4,0.5,2,https://www.mouser.com/ProductDetail/KYOCERA-AVX/KGM05AR51A105KN
-10uF Capacitor,5,0.1,0.5,https://www.digikey.com/en/products/detail/murata-electronics/GRM155R60J106ME15D/5877401
+10uF Capacitor,4,0.48,1.92,https://www.digikey.com/en/products/detail/yageo/CC0402MRX5R6BB106/7164364
 LED,2,0.3,0.6,https://www.digikey.com/en/products/detail/würth-elektronik/151051RS11000/4490012
 BLM15AX102SN1D,3,0.1,0.3,https://www.digikey.com/en/products/detail/murata-electronics/BLM15AX102SN1D/2256877
 0900FM15K0039,2,0.5,1,https://www.digikey.com/en/products/detail/johanson-technology-inc/0900FM15K0039001E/16639329
