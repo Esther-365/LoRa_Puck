@@ -1,6 +1,6 @@
 Part,Qty,Unit ($),Total ($),Vendor
 U.FL Connector,1,1.67,1.67,https://www.digikey.com/en/products/detail/hirose-electric-co-ltd/U-FL-R-SMT-1-10/2391570
-Antenna,1,9.99,9.99,https://www.amazon.com/dp/B0F8QLDMST
+Antenna,1,4.56,4.56,https://www.digikey.com/en/products/detail/olimex-ltd/ANTENNA-20CM-915MHZ-U-FL/29979324
 100nF capacitor,20,0.1,2,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B104KP5VPNC/20498482
 470NF Capacitor,2,0.29,0.58,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05Y474KP5VPJC/20532337
 3.3pF capacitor,4,0.02,0.08,https://www.digikey.com/en/products/detail/murata-electronics/GRM1555C1H3R3CA01D/3693848
@@ -24,7 +24,7 @@ USBC Receptacle,1,0.8,0.8,https://www.digikey.com/en/products/detail/gct/USB4105
 27Resistor,6,0.05,0.3,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-2RKF27R0X/1746179
 5.1k resistor,6,0.3,1.8,https://www.digikey.com/en/products/detail/yageo/RC0402FR-075K1L/726624
 330 Resistor,2,0.03,0.06,https://www.digikey.com/en/products/detail/yageo/RC0402FR-07330RL/726594
-SX1262IMLTRT,1,9.3,9.3,https://www.amazon.com/SX1262IMLTRT-SX1262-QFN-24-Global-Frequency/dp/B0D1VVR788/ref=sr_1_2
+SX1262IMLTRT,1,9.04,9.04,https://www.digikey.com/en/products/detail/semtech-corporation/SX1262IMLTRT/8564369
 RP2040,2,0.8,1.6,https://www.digikey.com/en/products/detail/raspberry-pi/SC0914-13/14306010
 PE4259,2,1.3,2.6,https://www.lcsc.com/product-detail/C470892.html?s_z=n_q_PE4259
 W25Q128JVS,1,5.8,5.8,https://www.digikey.com/en/products/detail/winbond-electronics/W25Q128JVSIQ-TR/5803944
